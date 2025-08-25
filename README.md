@@ -22,7 +22,7 @@ A Python program that automatically organizes the files in a folder, moving them
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/file-organizer.git
+   git clone https://github.com/tiagoperezfragoso/file_manager.git
    cd file_manager/src
 Run the program:
 
@@ -37,7 +37,6 @@ Copy
 Edit
 Enter the folder path to organize: C:\Users\YourName\Downloads
 📷 Demo
-(add here before/after screenshots of the organized folder)
 
 🔑 What I Learned
 How to manipulate files and directories with Python
